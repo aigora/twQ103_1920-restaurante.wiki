@@ -36,11 +36,17 @@ Para finalizar con las opciones del menú principal, la opción 4 nos permite ve
 
 Para finalizar el tour por el programa, vamos a explicar para qué sirve la opción 1 que entra al Portal de Empleados. Este es un submenú de uso exclusivo a los trabajadores del restaurante, al que se accede mediante una contraseña y un nombre de usuario que habrá sido previamente registrado.
 
+![](https://github.com/aigora/twQ103_1920-restaurante/blob/master/Images/Usuario%20y%20contrase%C3%B1a.png)
 ![](https://github.com/aigora/twQ103_1920-restaurante/blob/master/Images/Menu%20Empleados.png)
 
-La opción 1 nos permitirá ver el registro de los empleados que están trabajando en el restaurante en el momento 
+La opción 1 de este submenú nos permitirá ver el registro de los empleados que están trabajando en el restaurante en el momento. 
 
 ![](https://github.com/aigora/twQ103_1920-restaurante/blob/master/Images/Registro%20Empleados.png)
 
 La opción 2, permitirá a los empleados añadir nuevos elementos con sus precios correspondientes a la carta a la que los clientes tienen acceso. 
-![]()
+
+![](https://github.com/aigora/twQ103_1920-restaurante/blob/master/Images/A%C3%B1adir%20Producto.png)
+
+Para finalizar, la opción 3 será la que sirva para registrar a nuevos empleados que entren a trabajar al restaurante.
+
+![](https://github.com/aigora/twQ103_1920-restaurante/blob/master/Images/A%C3%B1adir%20Empleado.png)
