@@ -50,3 +50,5 @@ La opción 2, permitirá a los empleados añadir nuevos elementos con sus precio
 Para finalizar, la opción 3 será la que sirva para registrar a nuevos empleados que entren a trabajar al restaurante.
 
 ![](https://github.com/aigora/twQ103_1920-restaurante/blob/master/Images/A%C3%B1adir%20Empleado.png)
+
+**NOTA: las opciones 5 y 4 del menú principal sirven para salir como indica su nombre**
