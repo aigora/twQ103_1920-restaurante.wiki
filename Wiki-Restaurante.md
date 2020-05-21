@@ -1,4 +1,7 @@
 ### **RESTAURANTE CRUJIENTE CANGREJO**
+
+![](https://github.com/aigora/twQ103_1920-restaurante/blob/master/logo.png)
+
 #### Bienvenidos a nuestra wiki informativa en la que os vamos a explicar aspectos de nuestro trabajo como:
 * **Explicación del trabajo, así como sus objetivos.**
 * **Tutorial del programa con imágenes que ayudarán a navegar por él.**
@@ -50,3 +53,6 @@ Para finalizar, la opción 3 será la que sirva para registrar a nuevos empleado
 ![](https://github.com/aigora/twQ103_1920-restaurante/blob/master/Images/A%C3%B1adir%20Empleado.png)
 
 **NOTA: las opciones 5 y 4 del menú principal sirven para salir como indica su nombre**
+
+**DIAGRAMA DE FLUJO DEL PROGRAMA**
+![](https://github.com/aigora/twQ103_1920-restaurante/blob/master/Diagrama%20de%20flujo.jpeg)
