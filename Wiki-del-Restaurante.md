@@ -2,8 +2,6 @@
 #### Bienvenidos a nuestra wiki informativa en la que os vamos a explicar aspectos de nuestro trabajo como:
 * **Explicación del trabajo, así como sus objetivos.**
 * **Tutorial del programa con imágenes que ayudarán a navegar por él.**
-* **Algunas de las funciones que hemos utilizado para no sobrecargar el código.**
-* **La finalidad de los ficheros con los que trabaja nuestro programa.**
 __________________________________________________________________________________________________________________________
 * **Explicación del trabajo:**
 Hemos creado un programa que simule la página web de un restaurante. El programa presenta cuatro opciones principales y la de salir. Las opciones y sus objetivos son las siguientes:
